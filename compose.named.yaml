@@ -1,0 +1,12 @@
+# Use after approval instead of the Quick Tunnel command.
+services:
+  cloudflared:
+    # File secrets retain host ownership; match the owner of the 0600 token file.
+    user: "${TUNNEL_UID:?Set TUNNEL_UID in .env}:${TUNNEL_GID:?Set TUNNEL_GID in .env}"
+    command: [tunnel, --no-autoupdate, --protocol, http2, run, --token-file, /run/secrets/tunnel_token]
+    secrets:
+      - tunnel_token
+
+secrets:
+  tunnel_token:
+    file: ./secrets/cloudflare-tunnel-token

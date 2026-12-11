@@ -1,0 +1,7 @@
+# Optional loopback access for pre-approval verification. Never binds the LAN IP.
+services:
+  app:
+    environment:
+      WEB_COOKIE_SECURE: "false"
+    ports:
+      - "127.0.0.1:${LOCAL_PORT:-8000}:8000"

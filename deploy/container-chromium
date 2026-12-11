@@ -1,0 +1,3 @@
+#!/bin/sh
+# Docker confines this non-root browser; no host IPC, privileges or mounts needed.
+exec /opt/playwright/chromium-*/chrome-linux*/chrome --no-sandbox "$@"

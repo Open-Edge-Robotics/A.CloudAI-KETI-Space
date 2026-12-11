@@ -1,0 +1,59 @@
+name: keti-space
+
+services:
+  app:
+    # Chromium persists its hostname in SingletonLock alongside the login profile.
+    # Keep it stable across container recreation so Chromium can recover stale locks.
+    hostname: keti-space-app
+    build: .
+    image: keti-space:local
+    init: true
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        format: raw
+    environment:
+      BACKEND_HOST: 0.0.0.0
+      SHOECARE_PORT: "8000"
+      SHOECARE_HEADLESS: "true"
+      SHOECARE_CDP_PORT: "9222"
+      SHOECARE_PROFILE: /app/chrome_cdp_profile
+      SHOECARE_CHROME: /usr/local/bin/container-chromium
+      BACKEND_DB_PATH: /app/data/backend.sqlite3
+      BACKEND_FRONTEND_DIR: /app/frontend/dist
+      WEB_COOKIE_SECURE: "true"
+    volumes:
+      - app-data:/app/data
+      - browser-profile:/app/chrome_cdp_profile
+    shm_size: 1gb
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    stop_grace_period: 210s
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)"]
+      interval: 30s
+      timeout: 10s
+      start_period: 240s
+      retries: 3
+    logging: &logging
+      driver: json-file
+      options:
+        max-size: 10m
+        max-file: "3"
+
+  cloudflared:
+    image: ${CLOUDFLARED_IMAGE:-cloudflare/cloudflared:latest}
+    profiles: [public]
+    restart: unless-stopped
+    command: [tunnel, --no-autoupdate, --protocol, http2, --url, "http://app:8000"]
+    depends_on:
+      app:
+        condition: service_healthy
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    logging: *logging
+
+volumes:
+  app-data:
+  browser-profile:
