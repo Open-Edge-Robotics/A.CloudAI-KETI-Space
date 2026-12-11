@@ -6,7 +6,7 @@
 
 ## 기본 제어
 
-| 기능 | 메서드·경로 | JSON |
+| 기능 | 메서드/경로 | JSON |
 |---|---|---|
 | 전원 켜기 | POST `/shoecare/power` | `{"on":true}` |
 | 전원 끄기 | POST `/shoecare/power` | `{"on":false}` |
@@ -48,13 +48,13 @@ stateDiagram-v2
 
 하단 코스는 `dualCare=ON`에서 설정합니다.
 듀얼케어 모드 전환 시 기본 코스가 다시 선택되는 것을 관측했으므로,
-**모드 전환 후 원하는 상·하단 코스를 다시 설정**하세요.
+**모드 전환 후 원하는 상단과 하단 코스를 다시 설정**하세요.
 `TUBCLEAN`은 모델 정의에는 있지만 현재 기기의 직접 제어에서 ACK 11로 거부됐습니다.
 웹 앱에 노출하는 명령과 제약은 [BACKEND_INTERFACE.md](BACKEND_INTERFACE.md)를 참고하세요.
 
 ## 예약
 
-대기 상태(`INITIAL`)에서 `POST /shoecare/control`로 설정·취소합니다.
+대기 상태(`INITIAL`)에서 `POST /shoecare/control`로 설정하고 취소합니다.
 
 | 동작 | JSON |
 |---|---|
@@ -75,7 +75,7 @@ stateDiagram-v2
 | `endMelody` | `END_MELODY_0`, `END_MELODY_1` |
 | `initLCD` | `INIT_LCD_0`, `INIT_LCD_1`, `INIT_LCD_2`, `INIT_LCD_3` |
 
-소리·테마 설정은 기기 보고값을 기준으로 표시합니다. 보관 옵션 설정과 코스 종료 후 보관 운전은 구분합니다.
+소리와 테마 설정은 기기 보고값을 기준으로 표시합니다. 보관 옵션 설정과 코스 종료 후 보관 운전은 구분합니다.
 `autoKeepMode`, 시계/날짜 표시 등 기기가 거부한 설정은 웹 앱 명령으로 제공하지 않습니다.
 
 ## 패널 코스 목록
@@ -108,5 +108,5 @@ stateDiagram-v2
 
 이는 기기가 거부하는 명령을 강제로 적용하는 API가 아닙니다.
 기기 거부 응답은 `DEVICE_COMMAND_REJECTED` 또는 `LG_COMMAND_REJECTED`로 반환합니다.
-`door`는 조회·기록용이며 별도의 실행 차단 조건으로 사용하지 않습니다.
+`door`는 조회와 기록용이며 별도의 실행 차단 조건으로 사용하지 않습니다.
 서버나 검증 스크립트는 기기 펌웨어와 하드웨어를 수정하지 않습니다.
