@@ -1,0 +1,77 @@
+{
+  "source_module_sha256": "d411f1e69717a729f0dc771c82de0d2ef43149bac3a907b109632ffb22e29559",
+  "model_info": {
+    "productType": "SS",
+    "country": "WW",
+    "modelType": "SS",
+    "model": "shoeStyler",
+    "modelName": "SHS221KRB00",
+    "networkType": "WIFI",
+    "version": "1.17"
+  },
+  "enums": {
+    "courseTop": [
+      "NONE",
+      "STYLING_STANDARD",
+      "STYLING_LEATHER",
+      "STYLING_SUEDE",
+      "STYLING_GOLF",
+      "SANITARY_POWER",
+      "SANITARY_LEATHER",
+      "DRY_STANDARD",
+      "DRY_TIME",
+      "STYLING_SPEED",
+      "STYLING_SOCCER",
+      "TUBCLEAN"
+    ],
+    "courseBottom": [
+      "NONE",
+      "STYLING_STANDARD",
+      "STYLING_LEATHER",
+      "STYLING_SUEDE",
+      "STYLING_GOLF",
+      "SANITARY_POWER",
+      "SANITARY_LEATHER",
+      "DRY_STANDARD",
+      "DRY_TIME",
+      "STYLING_SPEED",
+      "STYLING_SOCCER",
+      "TUBCLEAN"
+    ],
+    "timeDryTop": [
+      "TIMEDRY_30",
+      "TIMEDRY_40",
+      "TIMEDRY_50",
+      "TIMEDRY_60",
+      "TIMEDRY_90",
+      "TIMEDRY_120",
+      "TIMEDRY_150"
+    ],
+    "timeDryBottom": [
+      "TIMEDRY_30",
+      "TIMEDRY_40",
+      "TIMEDRY_50",
+      "TIMEDRY_60",
+      "TIMEDRY_90",
+      "TIMEDRY_120",
+      "TIMEDRY_150"
+    ],
+    "buzzerLevel": [
+      "LEVEL_VERYHIGH",
+      "LEVEL_HIGH",
+      "LEVEL_MID",
+      "LEVEL_LOW",
+      "LEVEL_OFF"
+    ],
+    "endMelody": [
+      "END_MELODY_0",
+      "END_MELODY_1"
+    ],
+    "initLCD": [
+      "INIT_LCD_0",
+      "INIT_LCD_1",
+      "INIT_LCD_2",
+      "INIT_LCD_3"
+    ]
+  }
+}

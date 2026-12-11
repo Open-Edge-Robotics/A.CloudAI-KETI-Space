@@ -1,0 +1,1 @@
+"""Authenticated ThinQ appliance adapters."""
