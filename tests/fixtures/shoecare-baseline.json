@@ -1,0 +1,92 @@
+{
+  "online": true,
+  "shoeStyler": {
+    "accumulatedEnergyData": 111.0,
+    "autoKeepMode": "OFF",
+    "autoOrderCourse": "ON",
+    "baseDownloadCourseData": "NONE",
+    "buzzerLevel": "LEVEL_VERYHIGH",
+    "childLock": "OFF",
+    "courseBottom": "NONE",
+    "courseTop": "NONE",
+    "currentDateDisplay": "CURRENT_DATE_DISPLAY_OFF",
+    "currentDisplay_12_24": "CURRENT_DISPLAY_12",
+    "currentState": "POWEROFF",
+    "currentTimeDisplay": "CURRENT_TIME_DISPLAY_OFF",
+    "door": "CLOSE",
+    "downloadCourse1": "NONE",
+    "downloadCourse2": "NONE",
+    "downloadCourse3": "NONE",
+    "dualCare": "OFF",
+    "endMelody": "END_MELODY_0",
+    "energyMonitoring": 122.0,
+    "error": "NONE",
+    "filterRemain": 0.0,
+    "flagStopBottom": "OFF",
+    "flagStopTop": "OFF",
+    "initLCD": "INIT_LCD_0",
+    "initialTimeBottom": 0.0,
+    "initialTimeTop": 30.0,
+    "keepingMode": "OFF",
+    "keepingRemainTime": 0.0,
+    "operationTimeBottom": 0.0,
+    "operationTimeTop": 30.0,
+    "periodicEnergyData": 34.0,
+    "prevState": "POWEROFF",
+    "processBottom": "NONE",
+    "processTop": "NONE",
+    "protocolVersion": 0.0,
+    "remainTimeBottom": 0.0,
+    "remainTimeTop": 0.0,
+    "remoteMaintain": "OFF",
+    "remoteStart": "OFF",
+    "reservation": "OFF",
+    "reserveTime": 0.0,
+    "sequenceNum": 2.0,
+    "timeDryBottom": "TIMEDRY_30",
+    "timeDryTop": "TIMEDRY_30",
+    "PANEL_COURSE_LIST": "4",
+    "panelCrsList": [
+      {
+        "courseType": "course",
+        "courseValue": "STYLING_STANDARD"
+      },
+      {
+        "courseType": "course",
+        "courseValue": "SANITARY_POWER"
+      },
+      {
+        "courseType": "course",
+        "courseValue": "STYLING_SPEED"
+      },
+      {
+        "courseType": "course",
+        "courseValue": "SANITARY_LEATHER"
+      },
+      {
+        "courseType": "course",
+        "courseValue": "STYLING_LEATHER"
+      },
+      {
+        "courseType": "course",
+        "courseValue": "DRY_STANDARD"
+      },
+      {
+        "courseType": "course",
+        "courseValue": "DRY_TIME"
+      },
+      {
+        "courseType": "course",
+        "courseValue": "STYLING_SUEDE"
+      },
+      {
+        "courseType": "course",
+        "courseValue": "STYLING_GOLF"
+      },
+      {
+        "courseType": "course",
+        "courseValue": "STYLING_SOCCER"
+      }
+    ]
+  }
+}
